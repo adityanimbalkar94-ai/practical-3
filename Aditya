@@ -1,0 +1,27 @@
+<html>
+<head>
+    <title> Practical 3</title>
+</head>
+<body bgcolour="red">
+
+    <h1>Aditya Nimbalkar</h1>
+    <h2>CS25010</h2>
+
+    <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ol>
+    <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Mango</li>
+    </ul>
+    <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language</dd>
+    </dl>
+    <img src="‪C:\Users\adity\OneDrive\Pictures\Screenshots\bmw m5.jpg">
+    <a href="https://www.google.com">Clik here<\a>
+</body>
+</html>
