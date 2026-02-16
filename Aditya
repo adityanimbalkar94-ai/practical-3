@@ -2,7 +2,7 @@
 <head>
     <title> Practical 3</title>
 </head>
-<body bgcolour="red">
+<body bgcolor=" grey">
 
     <h1>Aditya Nimbalkar</h1>
     <h2>CS25010</h2>
@@ -21,7 +21,7 @@
         <dt>HTML</dt>
         <dd>HyperText Markup Language</dd>
     </dl>
-    <img src="‪C:\Users\adity\OneDrive\Pictures\Screenshots\bmw m5.jpg">
-    <a href="https://www.google.com">Clik here<\a>
+    <img src="https://i.pinimg.com/736x/d9/28/37/d92837e43a3307158157bf238c567cf1.jpg"width="300"><br>
+    <a href="https://www.google.com">Clik here</a>
 </body>
 </html>
